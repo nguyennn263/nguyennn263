@@ -1,4 +1,6 @@
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/491e3e44-11a0-487a-b07b-717f677bbe4a" width="400">
+<div align="center">
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/491e3e44-11a0-487a-b07b-717f677bbe4a" width="500">
+</div>
 
 <!--
 **nguyennn263/nguyennn263** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
